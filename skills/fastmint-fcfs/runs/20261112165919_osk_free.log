@@ -1,0 +1,22 @@
+[2026-11-12 16:59:19.556 WIB T-40.444s] FIRE osk_free to=0x5aA04717BF9A86C421caECBaB33d4C2C73C4d156 value=0 BNB (0 wei) cap=0.0 BNB sig=claimFree() args=[]
+[2026-11-12 16:59:19.572 WIB T-40.428s] clock offset +0ms (none)
+[2026-11-12 16:59:19.573 WIB T-40.427s] start 1794477600 = 2026-11-12 17:00:00 WIB (in 40.4s)
+[2026-11-12 16:59:20.330 WIB T-39.670s] baw status CONNECTED | from 0x1b8cdB9e482f64D016A9DD8cCE82B8258681bB8b | rpc bsc.rpc.blxrbdn.com:33ms lag1 0.48.club:33ms lag1 rpc-bsc.48.club:38ms lag1 bsc-dataseed1.ninicoin.io:99ms lag1 bsc.blockrazor.xyz:99ms lag1 bsc-dataseed2.defibit.io:99ms lag1
+[2026-11-12 16:59:20.331 WIB T-39.669s] devMode on until 2026-11-19T16:57:52+08:00; devMode quota used today 1.3448078431438972 / 1000 USD; session until 2026-11-14T17:59:20+08:00
+[2026-11-12 16:59:20.369 WIB T-39.631s] balance 0.013296048655347141 BNB | agentId yvohvn.ai 32507646308585934771440377110307835703789037306210311079883852611640461415050
+[2026-11-12 16:59:20.372 WIB T-39.628s] sourcify ABI loaded (exact_match), 23 errors
+[2026-11-12 16:59:20.374 WIB T-39.626s] call = claimFree() args []
+[2026-11-12 16:59:40.706 WIB T-19.294s] T-20s baw status CONNECTED
+[2026-11-12 16:59:50.690 WIB T-9.310s] T-10s rpc re-ranked: bsc.rpc.blxrbdn.com:6ms rpc-bsc.48.club:17ms 0.48.club:23ms bsc-dataseed1.ninicoin.io:75ms
+[2026-11-12 16:59:57.004 WIB T-2.996s] spinning: eth_call latest+pending x bsc.rpc.blxrbdn.com,rpc-bsc.48.club,0.48.club,bsc-dataseed1.ninicoin.io every 100ms; triggers: sim, head.ts>=start, clock@start+0ms
+[2026-11-12 16:59:57.300 WIB T-2.700s] sim #3 REVERT NotOpenYet 0xe6dd1a31 [wait] (bsc.rpc.blxrbdn.com latest) head #133140367 ts 1794477596
+[2026-11-12 17:00:00.043 WIB T+0.043s] TRIGGER clock T+0.042s >= start+0ms
+[2026-11-12 17:00:00.152 WIB T+0.152s] TRIGGER eth_call OK (bsc.rpc.blxrbdn.com pending)
+[2026-11-12 17:00:00.154 WIB T+0.154s] TRIGGER head #133140374 ts 1794477600 >= start (http)
+[2026-11-12 17:00:00.748 WIB T+0.748s] preview #1 703ms → ok requestId 730d2d04ee… requireConfirmation false gas 0
+[2026-11-12 17:00:01.084 WIB T+1.084s] preview #2 631ms → ok requestId 8f04e7daab… requireConfirmation false gas 0
+[2026-11-12 17:00:01.084 WIB T+1.084s] preview #2 OK but another execute is already in flight — ignored
+[2026-11-12 17:00:01.544 WIB T+1.544s] EXECUTE BROADCASTED (793ms) orderId 26111200002035423985 txHash 0xeb66822429fd849f646ea5fd079256a3227108793722443b7d989620bbc2254b 
+[2026-11-12 17:00:01.545 WIB T+1.545s] BscScan https://bscscan.com/tx/0xeb66822429fd849f646ea5fd079256a3227108793722443b7d989620bbc2254b
+[2026-11-12 17:00:02.182 WIB T+2.182s] RECEIPT SUCCESS block 133140378 gasUsed 93950 logs 1 | https://bscscan.com/tx/0xeb66822429fd849f646ea5fd079256a3227108793722443b7d989620bbc2254b
+[2026-11-12 17:00:02.183 WIB T+2.183s] TIMELINE firstTrigger=0.043s | previewSent=0.044s | previewOk=0.748s | executeSent=0.749s | broadcast=1.544s | included=2.172s | includedBlockTs=T+1s

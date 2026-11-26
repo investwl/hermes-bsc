@@ -1,0 +1,23 @@
+[2026-11-11 17:48:44.702 WIB T-675.298s] FIRE pengu_free to=0x75c6Db7072276CDe16f703D1aA70B8dbc1a187AC value=0 BNB (0 wei) cap=0.0 BNB sig=mintFree(uint256,uint256,uint256,uint256,address) args=["32507646308585934771440377110307835703789037306210311079883852611640461415050","1794394800","0","$now+1800","0x0000000000000000000000000000000000000000"] [DYNAMIC]
+[2026-11-11 17:48:44.737 WIB T-675.263s] clock offset +0ms (none)
+[2026-11-11 17:48:44.738 WIB T-675.262s] start 1794394800 = 2026-11-11 18:00:00 WIB (in 675.3s)
+[2026-11-11 17:48:45.528 WIB T-674.472s] baw status CONNECTED | from 0x1b8cdB9e482f64D016A9DD8cCE82B8258681bB8b | rpc bsc.rpc.blxrbdn.com:23ms 0.48.club:31ms rpc-bsc.48.club:41ms bsc-dataseed2.defibit.io:89ms lag1 bsc-dataseed.bnbchain.org:90ms lag1 bsc-dataseed1.binance.org:90ms lag1
+[2026-11-11 17:48:45.529 WIB T-674.471s] devMode on until 2026-11-18T18:46:25+08:00; devMode quota used today 0 / 1000 USD; session until 2026-11-13T18:48:45+08:00
+[2026-11-11 17:48:45.548 WIB T-674.452s] balance 0.015462549469021921 BNB | agentId yvohvn.ai 32507646308585934771440377110307835703789037306210311079883852611640461415050
+[2026-11-11 17:48:45.553 WIB T-674.447s] sourcify ABI loaded (exact_match), 34 errors
+[2026-11-11 17:48:45.561 WIB T-674.439s] call = mintFree(uint256,uint256,uint256,uint256,address) args ["32507646308585934771440377110307835703789037306210311079883852611640461415050","1794394800","0","1794395925","0x0000000000000000000000000000000000000000"]
+[2026-11-11 17:48:45.561 WIB T-674.439s] dynamic calldata now: 0xc431095547dead0052604dd6b7bb152e0e727bcd1a754cd52c470efc364ae666815cd28a000000000000000000000000000000000000000000000000000000006af44ab000…
+[2026-11-11 17:59:40.648 WIB T-19.352s] T-20s baw status CONNECTED
+[2026-11-11 17:59:50.640 WIB T-9.360s] T-10s rpc re-ranked: bsc.rpc.blxrbdn.com:7ms rpc-bsc.48.club:16ms 0.48.club:25ms bsc-dataseed2.defibit.io:77ms
+[2026-11-11 17:59:57.006 WIB T-2.994s] spinning: eth_call latest+pending x bsc.rpc.blxrbdn.com,rpc-bsc.48.club,0.48.club,bsc-dataseed2.defibit.io every 100ms; triggers: sim, head.ts>=start, clock@start+0ms
+[2026-11-11 17:59:57.314 WIB T-2.686s] sim #3 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com latest) head #132956490 ts 1794394796
+[2026-11-11 18:00:00.066 WIB T+0.066s] TRIGGER clock T+0.065s >= start+0ms
+[2026-11-11 18:00:00.162 WIB T+0.162s] TRIGGER head #132956497 ts 1794394800 >= start (http)
+[2026-11-11 18:00:00.178 WIB T+0.178s] TRIGGER eth_call OK (bsc.rpc.blxrbdn.com pending)
+[2026-11-11 18:00:00.771 WIB T+0.771s] preview #1 703ms → ok requestId 323ca56220… requireConfirmation false gas 0
+[2026-11-11 18:00:01.249 WIB T+1.249s] preview #2 773ms → ok requestId 572baf59f1… requireConfirmation false gas 0
+[2026-11-11 18:00:01.250 WIB T+1.250s] preview #2 OK but another execute is already in flight — ignored
+[2026-11-11 18:00:01.580 WIB T+1.580s] EXECUTE BROADCASTED (807ms) orderId 26111100002033398959 txHash 0x4c605427552ab1feaf68742cba17169517d7fc5bed29163c22a1ba8ce42d204a 
+[2026-11-11 18:00:01.580 WIB T+1.580s] BscScan https://bscscan.com/tx/0x4c605427552ab1feaf68742cba17169517d7fc5bed29163c22a1ba8ce42d204a
+[2026-11-11 18:00:02.019 WIB T+2.019s] RECEIPT SUCCESS block 132956501 gasUsed 289639 logs 2 | https://bscscan.com/tx/0x4c605427552ab1feaf68742cba17169517d7fc5bed29163c22a1ba8ce42d204a
+[2026-11-11 18:00:02.020 WIB T+2.020s] TIMELINE firstTrigger=0.066s | previewSent=0.067s | previewOk=0.772s | executeSent=0.772s | broadcast=1.580s | included=2.003s | includedBlockTs=T+1s

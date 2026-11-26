@@ -1,0 +1,37 @@
+[2026-11-11 17:46:15.551 WIB T-14.449s] FIRE pengu_free to=0x75c6Db7072276CDe16f703D1aA70B8dbc1a187AC value=0 BNB (0 wei) cap=0.0 BNB sig=mintFree(uint256,uint256,uint256,uint256,address) args=["32507646308585934771440377110307835703789037306210311079883852611640461415050","1794394800","0","$now+1800","0x0000000000000000000000000000000000000000"] [DYNAMIC] [DRY]
+[2026-11-11 17:46:15.566 WIB T-14.434s] clock offset +0ms (none)
+[2026-11-11 17:46:15.567 WIB T-14.433s] start 1794393990 = 2026-11-11 17:46:30 WIB (in 14.4s)
+[2026-11-11 17:46:16.752 WIB T-13.248s] baw status CONNECTED | from 0x1b8cdB9e482f64D016A9DD8cCE82B8258681bB8b | rpc bsc.rpc.blxrbdn.com:12ms rpc-bsc.48.club:22ms 0.48.club:40ms bsc-dataseed1.ninicoin.io:82ms lag1 bsc-dataseed1.binance.org:82ms lag1 bsc-dataseed2.defibit.io:82ms lag1
+[2026-11-11 17:46:16.755 WIB T-13.245s] devMode on until 2026-11-18T18:42:20+08:00; devMode quota used today 0 / 1000 USD; session until 2026-11-13T18:43:49+08:00
+[2026-11-11 17:46:16.836 WIB T-13.164s] balance 0.015462549469021921 BNB | agentId yvohvn.ai 32507646308585934771440377110307835703789037306210311079883852611640461415050
+[2026-11-11 17:46:16.847 WIB T-13.153s] sourcify ABI loaded (exact_match), 34 errors
+[2026-11-11 17:46:16.857 WIB T-13.143s] call = mintFree(uint256,uint256,uint256,uint256,address) args ["32507646308585934771440377110307835703789037306210311079883852611640461415050","1794394800","0","1794395776","0x0000000000000000000000000000000000000000"]
+[2026-11-11 17:46:16.858 WIB T-13.142s] dynamic calldata now: 0xc431095547dead0052604dd6b7bb152e0e727bcd1a754cd52c470efc364ae666815cd28a000000000000000000000000000000000000000000000000000000006af44ab000…
+[2026-11-11 17:46:17.564 WIB T-12.436s] T-13s baw status CONNECTED
+[2026-11-11 17:46:20.432 WIB T-9.568s] T-10s rpc re-ranked: bsc.rpc.blxrbdn.com:6ms rpc-bsc.48.club:13ms 0.48.club:28ms bsc-dataseed.bnbchain.org:74ms
+[2026-11-11 17:46:27.002 WIB T-2.998s] spinning: eth_call latest+pending x bsc.rpc.blxrbdn.com,rpc-bsc.48.club,0.48.club,bsc-dataseed.bnbchain.org every 100ms; triggers: sim, head.ts>=start, clock@start+0ms
+[2026-11-11 17:46:27.330 WIB T-2.670s] sim #3 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com latest) head #132954691 ts 1794393986
+[2026-11-11 17:46:30.016 WIB T+0.016s] TRIGGER clock T+0.013s >= start+0ms
+[2026-11-11 17:46:30.299 WIB T+0.299s] TRIGGER head #132954698 ts 1794393990 >= start (http)
+[2026-11-11 17:46:31.212 WIB T+1.212s] preview #1 1192ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:31.596 WIB T+1.596s] preview #2 1155ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:32.049 WIB T+2.049s] preview #3 1179ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:32.355 WIB T+2.355s] sim #50 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954702 ts 1794393991
+[2026-11-11 17:46:32.357 WIB T+2.357s] preview #4 1055ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:32.548 WIB T+2.548s] preview #5 807ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:33.001 WIB T+3.001s] preview #6 830ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:33.273 WIB T+3.273s] preview #7 677ms → wait sim failed (eth_call says MintNotStarted 0x06290e4e [wait])
+[2026-11-11 17:46:37.490 WIB T+7.490s] sim #100 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com latest) head #132954714 ts 1794393997
+[2026-11-11 17:46:42.569 WIB T+12.569s] sim #150 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954725 ts 1794394002
+[2026-11-11 17:46:47.645 WIB T+17.645s] sim #200 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954736 ts 1794394007
+[2026-11-11 17:46:52.720 WIB T+22.720s] sim #250 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954747 ts 1794394012
+[2026-11-11 17:46:57.789 WIB T+27.789s] sim #300 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954759 ts 1794394017
+[2026-11-11 17:47:02.868 WIB T+32.868s] sim #350 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954770 ts 1794394022
+[2026-11-11 17:47:07.946 WIB T+37.946s] sim #400 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954781 ts 1794394027
+[2026-11-11 17:47:13.016 WIB T+43.016s] sim #450 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954792 ts 1794394032
+[2026-11-11 17:47:18.091 WIB T+48.091s] sim #500 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954804 ts 1794394037
+[2026-11-11 17:47:23.157 WIB T+53.157s] sim #550 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954815 ts 1794394042
+[2026-11-11 17:47:28.233 WIB T+58.233s] sim #600 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954827 ts 1794394048
+[2026-11-11 17:47:33.299 WIB T+63.299s] sim #650 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954837 ts 1794394052
+[2026-11-11 17:47:38.364 WIB T+68.364s] sim #700 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com pending) head #132954849 ts 1794394058
+[2026-11-11 17:47:43.426 WIB T+73.426s] sim #750 REVERT MintNotStarted 0x06290e4e [wait] (bsc.rpc.blxrbdn.com latest) head #132954860 ts 1794394062

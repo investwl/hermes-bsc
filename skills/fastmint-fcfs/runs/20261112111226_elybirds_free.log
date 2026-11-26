@@ -1,0 +1,16 @@
+[2026-11-12 11:12:26.149 WIB] FIRE elybirds_free to=0x43621DF3F0A215F507EBBE5eCf530714788Bf29f value=0 BNB (0 wei) cap=0.0 BNB sig=mint(uint256) args=[1]
+[2026-11-12 11:12:26.399 WIB] clock offset +0ms (none)
+[2026-11-12 11:12:27.210 WIB] baw status CONNECTED | from 0x1b8cdB9e482f64D016A9DD8cCE82B8258681bB8b | rpc bsc.rpc.blxrbdn.com:25ms rpc-bsc.48.club:27ms 0.48.club:30ms bsc-dataseed.bnbchain.org:104ms lag1 bsc-dataseed1.ninicoin.io:104ms lag1 bsc-dataseed1.binance.org:104ms lag1
+[2026-11-12 11:12:27.211 WIB] devMode on until 2026-11-19T11:15:05+08:00; devMode quota used today 0 / 1000 USD; session until 2026-11-14T12:12:27+08:00
+[2026-11-12 11:12:27.228 WIB] balance 0.015321443080268902 BNB | agentId yvohvn.ai 32507646308585934771440377110307835703789037306210311079883852611640461415050
+[2026-11-12 11:12:27.231 WIB] sourcify ABI loaded (exact_match), 14 errors
+[2026-11-12 11:12:27.232 WIB] call = mint(uint256) payable args ["1"]
+[2026-11-12 11:12:27.237 WIB] spinning: eth_call latest+pending x bsc.rpc.blxrbdn.com,rpc-bsc.48.club,0.48.club,bsc-dataseed.bnbchain.org every 100ms; triggers: sim, head.ts>=start
+[2026-11-12 11:12:27.238 WIB] TRIGGER no --start: fire now
+[2026-11-12 11:12:27.257 WIB] TRIGGER eth_call OK (rpc-bsc.48.club latest)
+[2026-11-12 11:12:27.979 WIB] preview #1 735ms → ok requestId 06f4eed739… requireConfirmation false gas 0
+[2026-11-12 11:12:28.227 WIB] preview #2 566ms → ok requestId 1c037cbe14… requireConfirmation false gas 0
+[2026-11-12 11:12:28.227 WIB] preview #2 OK but another execute is already in flight — ignored
+[2026-11-12 11:12:28.666 WIB] EXECUTE BROADCASTED (685ms) orderId 26111200002034870842 txHash 0x2888232d7eb89b7da230ecbb0dc6cf9ff45b6054d85f289e4c481ec23dd3204c 
+[2026-11-12 11:12:28.667 WIB] BscScan https://bscscan.com/tx/0x2888232d7eb89b7da230ecbb0dc6cf9ff45b6054d85f289e4c481ec23dd3204c
+[2026-11-12 11:12:29.088 WIB] RECEIPT SUCCESS block 133094124 gasUsed 112666 logs 1 | https://bscscan.com/tx/0x2888232d7eb89b7da230ecbb0dc6cf9ff45b6054d85f289e4c481ec23dd3204c

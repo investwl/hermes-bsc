@@ -1,0 +1,18 @@
+[2026-11-19 18:07:33.009 WIB] FIRE augent_free to=0xAAdD9058b3DaaB00439457D82c2C508a5cc1c393 value=0 BNB (0 wei) cap=0.0 BNB sig=claimFree() args=[]
+[2026-11-19 18:07:33.049 WIB] clock offset +0ms (none)
+[2026-11-19 18:07:34.219 WIB] baw status CONNECTED | from 0x1b8cdB9e482f64D016A9DD8cCE82B8258681bB8b | rpc bsc.rpc.blxrbdn.com:39ms 0.48.club:39ms rpc-bsc.48.club:50ms bsc-dataseed2.defibit.io:112ms lag1 bsc-dataseed1.binance.org:117ms lag1 bsc-dataseed1.ninicoin.io:118ms lag1
+[2026-11-19 18:07:34.220 WIB] devMode on until 2026-11-26T19:07:26+08:00; devMode quota used today 0 / 1000 USD; session until 2026-11-21T19:07:33+08:00
+[2026-11-19 18:07:34.288 WIB] balance 0.015246954170144927 BNB | agentId yvohvn.ai 32507646308585934771440377110307835703789037306210311079883852611640461415050
+[2026-11-19 18:07:34.292 WIB] sourcify ABI loaded (exact_match), 16 errors
+[2026-11-19 18:07:34.294 WIB] call = claimFree() args []
+[2026-11-19 18:07:34.295 WIB] spinning: eth_call latest+pending x bsc.rpc.blxrbdn.com,0.48.club,rpc-bsc.48.club,bsc-dataseed2.defibit.io every 100ms; triggers: sim, head.ts>=start
+[2026-11-19 18:07:34.296 WIB] TRIGGER no --start: fire now
+[2026-11-19 18:07:34.331 WIB] TRIGGER eth_call OK (bsc.rpc.blxrbdn.com latest)
+[2026-11-19 18:07:35.169 WIB] preview #1 868ms → ok requestId 7895d69f25… requireConfirmation false gas 0
+[2026-11-19 18:07:35.584 WIB] preview #2 867ms → ok requestId 51114db388… requireConfirmation false gas 0
+[2026-11-19 18:07:35.585 WIB] preview #2 OK but another execute is already in flight — ignored
+[2026-11-19 18:07:36.118 WIB] preview #3 976ms → ok requestId 8711e546ee… requireConfirmation false gas 0
+[2026-11-19 18:07:36.118 WIB] preview #3 OK but another execute is already in flight — ignored
+[2026-11-19 18:07:36.280 WIB] EXECUTE BROADCASTED (1108ms) orderId 26111900002066189412 txHash 0x337226c1205d31e7f28b4296d10def62637fd04219d43468ed46d2206e0b50a2 
+[2026-11-19 18:07:36.280 WIB] BscScan https://bscscan.com/tx/0x337226c1205d31e7f28b4296d10def62637fd04219d43468ed46d2206e0b50a2
+[2026-11-19 18:07:36.499 WIB] RECEIPT SUCCESS block 134492541 gasUsed 67143 logs 1 | https://bscscan.com/tx/0x337226c1205d31e7f28b4296d10def62637fd04219d43468ed46d2206e0b50a2

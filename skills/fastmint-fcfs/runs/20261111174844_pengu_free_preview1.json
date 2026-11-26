@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "data": {
+    "requestId": "323ca562201e449496bcb538c3cbb692",
+    "parsedTx": {
+      "transactionType": "ContractInteraction",
+      "action": "0xc4310955",
+      "contractAddress": "0x75c6Db7072276CDe16f703D1aA70B8dbc1a187AC",
+      "contractAddressList": null,
+      "transactionTypeTranslationKey": null
+    },
+    "simulationResult": {
+      "gasTokenFromData": 0,
+      "balanceChanges": [
+        {
+          "contractAddress": "0x75c6Db7072276CDe16f703D1aA70B8dbc1a187AC",
+          "change": 3e+25,
+          "owner": "0x1b8cdb9e482f64d016a9dd8cce82b8258681bb8b",
+          "tokenType": "Erc20",
+          "tokenId": null
+        }
+      ],
+      "simulationErrorDetail": null,
+      "simulationCode": "000000000",
+      "preCheckCode": "",
+      "authorityChanges": [],
+      "allowanceChanges": []
+    },
+    "risks": {
+      "addresses": {},
+      "riskDetails": [],
+      "riskBehaviors": []
+    },
+    "tokenInfos": {
+      "0x75c6Db7072276CDe16f703D1aA70B8dbc1a187AC": {
+        "name": "PenguAgent",
+        "symbol": "PENGU",
+        "decimals": 18,
+        "icon": null,
+        "price": null
+      }
+    },
+    "requireConfirmation": false,
+    "expiresAt": 1794395100719,
+    "gasLimit": null
+  }
+}

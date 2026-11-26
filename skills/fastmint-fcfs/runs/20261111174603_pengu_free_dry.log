@@ -1,0 +1,3 @@
+[2026-11-11 17:46:03.867 WIB] ERR Error: bad --start (use unix seconds, HH:MM[:SS] WIB, or ISO-8601): now+15s
+    at Object.parseStart (/home/ubuntu/.hermes/skills/fastmint-fcfs/lib.js:90:17)
+    at /home/ubuntu/.hermes/skills/fastmint-fcfs/fire.js:335:17

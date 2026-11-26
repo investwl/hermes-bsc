@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "data": {
+    "requestId": "1c037cbe1494448e9eaf7feba5e8fa2a",
+    "parsedTx": {
+      "transactionType": "ContractInteraction",
+      "action": "0xa0712d68",
+      "contractAddress": "0x43621DF3F0A215F507EBBE5eCf530714788Bf29f",
+      "contractAddressList": null,
+      "transactionTypeTranslationKey": null
+    },
+    "simulationResult": {
+      "gasTokenFromData": 0,
+      "balanceChanges": [
+        {
+          "contractAddress": "0x43621DF3F0A215F507EBBE5eCf530714788Bf29f",
+          "change": 1,
+          "owner": "0x1b8cdb9e482f64d016a9dd8cce82b8258681bb8b",
+          "tokenType": "Erc721",
+          "tokenId": "0x0000000000000000000000000000000000000000000000000000000000000734"
+        }
+      ],
+      "simulationErrorDetail": null,
+      "simulationCode": "000000000",
+      "preCheckCode": "",
+      "authorityChanges": [],
+      "allowanceChanges": []
+    },
+    "risks": {
+      "addresses": {},
+      "riskDetails": [],
+      "riskBehaviors": []
+    },
+    "tokenInfos": {
+      "0x43621DF3F0A215F507EBBE5eCf530714788Bf29f": {
+        "name": "Elybirds",
+        "symbol": "ELYB",
+        "decimals": null,
+        "icon": null,
+        "price": null
+      }
+    },
+    "requireConfirmation": false,
+    "expiresAt": 1794457048173,
+    "gasLimit": null
+  }
+}
