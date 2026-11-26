@@ -1,0 +1,2 @@
+/usr/bin/baw
+lrwxrwxrwx 1 root root 57 Nov  4 22:26 /usr/bin/baw -> ../lib/node_modules/@binance/agentic-wallet/dist/index.js
