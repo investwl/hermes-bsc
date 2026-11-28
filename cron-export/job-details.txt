@@ -1,0 +1,166 @@
+### smart-wallet-tracker
+    Name:      smart-wallet-tracker
+    Schedule:  every 45m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:39:45.373125+07:00
+    Deliver:   origin
+    Skills:    bsc-contract-audit, launch-curve-audit, binance-agentic-wallet
+    Monitor:   unified_mint_monitor.sh (agent runs only on output change)
+    Changed:   2026-11-19T22:51:07.575511+07:00
+    Last run:  2026-11-19T22:54:45.373125+07:00  ok
+
+### refresh-wallet-list
+    Name:      refresh-wallet-list
+    Schedule:  every 480m
+    Repeat:    ∞
+    Next run:  2026-11-20T00:51:20.495826+07:00
+    Deliver:   origin
+    Script:    update_wallet_list.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T16:51:20.495826+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T16:50:20.876886+07:00)
+    ⚠ Last failure at 2026-11-11T16:27:51.043720+07:00: Script exited with code 1 — recovered since
+
+  778938cfa7b7 [paused]
+    Name:      x-alpha-bsc-track
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:22:01.173520+07:00
+
+### x-alpha-bsc-track
+    Name:      x-alpha-bsc-track
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:22:01.173520+07:00
+    Deliver:   origin
+    Skills:    bsc-contract-audit, launch-curve-audit, binance-agentic-wallet
+    Monitor:   x_watch_phkaa/run.sh (agent runs only on output change)
+    Changed:   2026-11-19T22:49:32.128944+07:00
+    Last run:  2026-11-19T22:52:01.173520+07:00  ok
+
+### nft-portfolio-monitor
+    Name:      nft-portfolio-monitor
+    Schedule:  every 360m
+    Repeat:    ∞
+    Next run:  2026-11-20T02:36:38.563231+07:00
+    Deliver:   origin
+    Skills:    portfolio
+    Last run:  2026-11-19T20:36:38.563231+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T20:34:36.491903+07:00)
+    Execution: completed  c11cce8a56ce4ee4874df6165d6570ab
+
+  8190f6e7f6f5 [paused]
+    Name:      yama-tradeable-monitor
+    Schedule:  every 60m
+    Repeat:    ∞
+    Next run:  2026-11-11T14:48:20.452931+07:00
+
+### yama-tradeable-monitor
+    Name:      yama-tradeable-monitor
+    Schedule:  every 60m
+    Repeat:    ∞
+    Next run:  2026-11-11T14:48:20.452931+07:00
+    Deliver:   origin
+    Skills:    crypto-alpha-monitoring
+    Monitor:   yama_monitor.sh (agent runs only on output change)
+    Changed:   2026-11-10T21:31:19.425069+07:00
+    Last run:  2026-11-11T13:48:20.452931+07:00  ok
+
+### alpha-consolidated-monitor
+    Name:      alpha-consolidated-monitor
+    Schedule:  every 60m
+    Repeat:    ∞
+    Next run:  2026-11-11T15:15:07.482276+07:00
+    Deliver:   origin
+    Script:    alpha_consolidated_monitor.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-11T14:15:07.482276+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-11T14:14:08.037087+07:00)
+
+  f58964e6f258 [paused]
+    Name:      fastmint-github-updater
+    Schedule:  every day at 00:00
+    Repeat:    ∞
+    Next run:  2026-11-20T00:00:00+07:00
+
+### fastmint-github-updater
+    Name:      fastmint-github-updater
+    Schedule:  every day at 00:00
+    Repeat:    ∞
+    Next run:  2026-11-20T00:00:00+07:00
+    Deliver:   origin
+    Script:    fastmint_updater/run.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Timezone:  Asia/Jakarta
+    Last run:  2026-11-19T00:00:19.139037+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T00:00:00+07:00)
+
+  154f6d44f98e [paused]
+    Name:      hourly-summary
+    Schedule:  0 * * * *
+    Repeat:    ∞
+    Next run:  2026-11-20T00:00:00+07:00
+
+### claf-claim-watch
+    Name:      claf-claim-watch
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:45:24.562746+07:00
+    Deliver:   origin
+    Script:    claf_claim/run.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T23:15:24.562746+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T23:14:24.689377+07:00)
+    Execution: completed  b7f53a7d6f0b4d3a878256c4059ab1fc
+
+  b5da2a69b548 [paused]
+    Name:      augent-pool-watch
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:28:17.300762+07:00
+
+### augent-pool-watch
+    Name:      augent-pool-watch
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:28:17.300762+07:00
+    Deliver:   origin
+    Script:    augent_monitor.py
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T22:58:17.300762+07:00  error: Script exited with code 1
+stderr:
+Traceback (most recent call last):
+  File "<string>", line 16, in <module>
+    exec(code, main.__dict__)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.hermes/scripts/augent_monitor.py", line 9, in <module>
+    from Crypto.Hash import keccak
+ModuleNotFoundError: No module named 'Crypto'  (9 failures in a row)
+    Dispatch:  on time (scheduled 2026-11-19T22:57:17.714947+07:00)
+    Execution: failed  f80264cdfd9c40968404e2ab4634b0c0
+    ⚠ Last failure at 2026-11-19T22:58:17.300762+07:00: Script exited with code 1
+
+  27b77593e598 [paused]
+    Name:      termix-worker-monitor
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:11:19.245565+07:00
+
+### termix-worker-monitor
+    Name:      termix-worker-monitor
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:11:19.245565+07:00
+    Deliver:   origin
+    Script:    termix_cron.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T22:41:19.245565+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T22:40:18.105663+07:00)
+    Execution: completed  3e835d885e9047f5823d0c328a9d8fa1
+
+  f92636706a69 [active]
+    Name:      makefun-fresh-bounty-15m
+    Schedule:  every 15m
+    Repeat:    ∞
+    Next run:  2026-11-28T15:24:32.407187+07:00
+

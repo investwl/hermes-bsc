@@ -1,0 +1,230 @@
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         Scheduled Jobs (profile: default)               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  7664e358c837 [paused]
+    Name:      smart-wallet-tracker
+    Schedule:  every 45m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:39:45.373125+07:00
+    Deliver:   origin
+    Skills:    bsc-contract-audit, launch-curve-audit, binance-agentic-wallet
+    Monitor:   unified_mint_monitor.sh (agent runs only on output change)
+    Changed:   2026-11-19T22:51:07.575511+07:00
+    Last run:  2026-11-19T22:54:45.373125+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T22:47:19.626728+07:00)
+    Execution: completed  bcedd36788804b4096ec8e56f2f4684e
+    ⚠ Last failure at 2026-11-06T23:51:12.717637+07:00: RuntimeError: HTTP 400: sensenova-6.8-flash is not a valid model ID — recovered since
+
+  32245d662120 [paused]
+    Name:      refresh-wallet-list
+    Schedule:  every 480m
+    Repeat:    ∞
+    Next run:  2026-11-20T00:51:20.495826+07:00
+    Deliver:   origin
+    Script:    update_wallet_list.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T16:51:20.495826+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T16:50:20.876886+07:00)
+    ⚠ Last failure at 2026-11-11T16:27:51.043720+07:00: Script exited with code 1 — recovered since
+
+  778938cfa7b7 [paused]
+    Name:      x-alpha-bsc-track
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:22:01.173520+07:00
+    Deliver:   origin
+    Skills:    bsc-contract-audit, launch-curve-audit, binance-agentic-wallet
+    Monitor:   x_watch_phkaa/run.sh (agent runs only on output change)
+    Changed:   2026-11-19T22:49:32.128944+07:00
+    Last run:  2026-11-19T22:52:01.173520+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T22:47:30.637978+07:00)
+    Execution: completed  9700562aeae44bbfbbc756538ec157b6
+    ⚠ Last failure at 2026-11-06T23:39:40.253656+07:00: RuntimeError: HTTP 400: sensenova-6.8-flash is not a valid model ID — recovered since
+
+  89b5f2c6f44a [paused]
+    Name:      nft-portfolio-monitor
+    Schedule:  every 360m
+    Repeat:    ∞
+    Next run:  2026-11-20T02:36:38.563231+07:00
+    Deliver:   origin
+    Skills:    portfolio
+    Last run:  2026-11-19T20:36:38.563231+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T20:34:36.491903+07:00)
+    Execution: completed  c11cce8a56ce4ee4874df6165d6570ab
+
+  8190f6e7f6f5 [paused]
+    Name:      yama-tradeable-monitor
+    Schedule:  every 60m
+    Repeat:    ∞
+    Next run:  2026-11-11T14:48:20.452931+07:00
+    Deliver:   origin
+    Skills:    crypto-alpha-monitoring
+    Monitor:   yama_monitor.sh (agent runs only on output change)
+    Changed:   2026-11-10T21:31:19.425069+07:00
+    Last run:  2026-11-11T13:48:20.452931+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-11T13:47:20.451833+07:00)
+
+  339ff61c9553 [paused]
+    Name:      alpha-consolidated-monitor
+    Schedule:  every 60m
+    Repeat:    ∞
+    Next run:  2026-11-11T15:15:07.482276+07:00
+    Deliver:   origin
+    Script:    alpha_consolidated_monitor.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-11T14:15:07.482276+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-11T14:14:08.037087+07:00)
+
+  f58964e6f258 [paused]
+    Name:      fastmint-github-updater
+    Schedule:  every day at 00:00
+    Repeat:    ∞
+    Next run:  2026-11-20T00:00:00+07:00
+    Deliver:   origin
+    Script:    fastmint_updater/run.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Timezone:  Asia/Jakarta
+    Last run:  2026-11-19T00:00:19.139037+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T00:00:00+07:00)
+
+  154f6d44f98e [paused]
+    Name:      hourly-summary
+    Schedule:  0 * * * *
+    Repeat:    ∞
+    Next run:  2026-11-20T00:00:00+07:00
+    Deliver:   origin
+    Script:    hourly_summary.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T23:01:48.059905+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T23:00:00+07:00)
+    Execution: completed  20e5b110e4c645e3b162fdf0aaeb4c4c
+
+  17564728bed7 [paused]
+    Name:      claf-claim-watch
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:45:24.562746+07:00
+    Deliver:   origin
+    Script:    claf_claim/run.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T23:15:24.562746+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T23:14:24.689377+07:00)
+    Execution: completed  b7f53a7d6f0b4d3a878256c4059ab1fc
+
+  b5da2a69b548 [paused]
+    Name:      augent-pool-watch
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:28:17.300762+07:00
+    Deliver:   origin
+    Script:    augent_monitor.py
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T22:58:17.300762+07:00  error: Script exited with code 1
+stderr:
+Traceback (most recent call last):
+  File "<string>", line 16, in <module>
+    exec(code, main.__dict__)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/.hermes/scripts/augent_monitor.py", line 9, in <module>
+    from Crypto.Hash import keccak
+ModuleNotFoundError: No module named 'Crypto'  (9 failures in a row)
+    Dispatch:  on time (scheduled 2026-11-19T22:57:17.714947+07:00)
+    Execution: failed  f80264cdfd9c40968404e2ab4634b0c0
+    ⚠ Last failure at 2026-11-19T22:58:17.300762+07:00: Script exited with code 1
+
+  27b77593e598 [paused]
+    Name:      termix-worker-monitor
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-19T23:11:19.245565+07:00
+    Deliver:   origin
+    Script:    termix_cron.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-19T22:41:19.245565+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-19T22:40:18.105663+07:00)
+    Execution: completed  3e835d885e9047f5823d0c328a9d8fa1
+
+  f92636706a69 [active]
+    Name:      makefun-fresh-bounty-15m
+    Schedule:  every 15m
+    Repeat:    ∞
+    Next run:  2026-11-28T15:24:32.407187+07:00
+    Deliver:   telegram:5015605198
+    Script:    mkf_fresh_monitor.sh
+    Monitor:   mkf_fresh_monitor.sh (agent runs only on output change)
+    Changed:   2026-11-28T13:34:14.715540+07:00
+    Last run:  2026-11-28T15:09:32.407187+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-28T15:08:32.985769+07:00)
+    Execution: completed  1c158be0dd4040378233e11ab920a497
+    ⚠ Last failure at 2026-11-25T03:28:58.534535+07:00: Script exited with code 1 — recovered since
+
+  4de0c83bad18 [active]
+    Name:      makefun-autoenter-discover
+    Schedule:  every 30m
+    Repeat:    ∞
+    Next run:  2026-11-28T15:25:31.820462+07:00
+    Deliver:   telegram:5015605198
+    Script:    mkf_autoenter_discover.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-28T14:55:31.820462+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-28T14:54:31.743396+07:00)
+    Execution: completed  3545e76c6358494da5541240ccc5dedf
+
+  ecf2f22863b3 [active]
+    Name:      makefun-autoenter-worker
+    Schedule:  every 60m
+    Repeat:    ∞
+    Next run:  2026-11-28T15:27:32.151921+07:00
+    Deliver:   telegram:5015605198
+    Script:    mkf_autoenter_discover.sh
+    Last run:  2026-11-28T14:27:32.151921+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-28T14:27:14.999395+07:00)
+    Execution: completed  25792b199b844f9fb3e0c406340c77b6
+
+  37234163dcbd [paused]
+    Name:      square-auto-post-6h
+    Schedule:  every 360m
+    Repeat:    ∞
+    Next run:  2026-11-26T20:57:05.802193+07:00
+    Deliver:   telegram
+    Script:    square_auto_post.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-26T14:57:05.802193+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-26T14:56:05.391244+07:00)
+    Execution: completed  e64e6df2a20e439aa09d66a6d134a8ce
+
+  ea7c1ca2f446 [active]
+    Name:      square-metrics-review-daily
+    Schedule:  0 9 * * *
+    Repeat:    ∞
+    Next run:  2026-11-29T09:00:00+07:00
+    Deliver:   telegram
+    Last run:  2026-11-28T09:00:34.039895+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-28T09:00:00+07:00)
+    Execution: completed  712c3d6df0434e618cf3632feb9a0aae
+
+  6e8bf80bceab [paused]
+    Name:      square-news-auto
+    Schedule:  every 45m
+    Repeat:    ∞
+    Next run:  2026-11-26T15:43:45.006943+07:00
+    Deliver:   telegram
+    Script:    square_news.sh
+    Mode:      no-agent (script stdout delivered directly)
+    Last run:  2026-11-26T14:58:45.006943+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-26T14:37:48.405987+07:00)
+    Execution: completed  f1c7811a1426433ea1655f84bad2aa32
+
+  94282268b62e [active]
+    Name:      mkf-scout
+    Schedule:  */30 * * * *
+    Repeat:    ∞
+    Next run:  2026-11-28T15:30:00+07:00
+    Deliver:   telegram
+    Last run:  2026-11-28T15:00:40.855428+07:00  ok
+    Dispatch:  on time (scheduled 2026-11-28T15:00:00+07:00)
+    Execution: completed  0d3135ca90ac4a6ca16ab3397fc38877
+    ⚠ Last failure at 2026-11-28T01:00:28.653259+07:00: RuntimeError: ⚠️ No reply: every provider in the fallback chain kept failing over, so the turn stopped instead of retry… — recovered since
+
